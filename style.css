@@ -1,0 +1,263 @@
+:root {
+  --asfalto: #24262B;
+  --asfalto-claro: #2F3238;
+  --aco: #E4E7E9;
+  --aco-escuro: #e0d9e3;
+  --texto: #1D1F22;
+  --texto-suave: #6B7075;
+  --ambar: #2782b7;
+  --azul-aco: #5C8AA6;
+  --branco: #dfd7de;
+
+  --display: 'Bebas Neue', sans-serif;
+  --body: 'Work Sans', sans-serif;
+  --mono: 'Space Mono', monospace;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--branco);
+  color: var(--texto);
+  font-family: var(--body);
+}
+
+/* topo */
+.topo {
+  background: var(--asfalto);
+  color: var(--branco);
+  padding: 3rem 1.5rem 3.5rem;
+}
+
+.topo-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.logo {
+  font-family: var(--display);
+  font-size: clamp(2.5rem, 7vw, 4rem);
+  letter-spacing: 0.02em;
+  margin: 0;
+  line-height: 1;
+}
+
+.logo span { color: var(--ambar); }
+
+.slogan {
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  color: var(--aco-escuro);
+  margin: 0.5rem 0 0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* filtros */
+.filtros-wrap {
+  background: var(--asfalto-claro);
+  padding: 1rem 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.filtros {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.filtros input,
+.filtros select {
+  font-family: var(--body);
+  font-size: 0.9rem;
+  padding: 0.6rem 0.9rem;
+  border: none;
+  border-radius: 4px;
+  background: var(--branco);
+  color: var(--texto);
+}
+
+.filtros input { flex: 1; min-width: 180px; }
+
+/* grade de carros */
+.grade {
+  max-width: 1100px;
+  margin: 2.5rem auto;
+  padding: 0 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.75rem;
+}
+
+.vazio {
+  text-align: center;
+  font-family: var(--mono);
+  color: var(--texto-suave);
+  padding: 3rem 1.5rem;
+}
+
+/* card do carro, como uma ficha de showroom */
+.card {
+  background: var(--aco);
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+}
+
+.card-foto {
+  aspect-ratio: 4 / 3;
+  background: linear-gradient(135deg, var(--aco-escuro), var(--aco));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-foto .placeholder-txt {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--texto-suave);
+  text-align: center;
+  padding: 0 1rem;
+}
+
+/* plaquinha estilo placa de carro, com ano e km */
+.placa {
+  position: absolute;
+  bottom: 0.6rem;
+  left: 0.6rem;
+  background: var(--branco);
+  border: 2px solid var(--asfalto);
+  border-radius: 3px;
+  font-family: var(--mono);
+  font-weight: 700;
+  font-size: 0.7rem;
+  padding: 0.2rem 0.5rem;
+  letter-spacing: 0.03em;
+}
+
+.card-info {
+  padding: 1rem 1.1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.card-marca {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  color: var(--azul-aco);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.card-modelo {
+  font-family: var(--display);
+  font-size: 1.5rem;
+  margin: 0;
+  letter-spacing: 0.01em;
+}
+
+.card-specs {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--texto-suave);
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.card-rodape {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 0.5rem;
+}
+
+/* etiqueta de preço, como o adesivo no vidro do carro */
+.etiqueta {
+  background: var(--ambar);
+  color: var(--asfalto);
+  font-family: var(--mono);
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 3px;
+  transform: rotate(-2deg);
+}
+
+.card-btn {
+  font-family: var(--body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--asfalto);
+  text-decoration: none;
+  border-bottom: 2px solid var(--asfalto);
+}
+
+/* rodapé */
+.rodape {
+  background: var(--asfalto);
+  color: var(--aco-escuro);
+  text-align: center;
+  padding: 2rem 1.5rem;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+}
+
+.rodape a {
+  color: var(--ambar);
+  text-decoration: none;
+}
+
+/* responsivo */
+@media (max-width: 640px) {
+  .grade { grid-template-columns: 1fr; }
+  .filtros { flex-direction: column; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
+
+a:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 2px solid var(--azul-aco);
+  outline-offset: 2px;
+}
+#limpar-filtros {
+  font-family: var(--body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--aco-escuro);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--branco);
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+#limpar-filtros:hover {
+  background: rgba(255,255,255,0.1);
+}

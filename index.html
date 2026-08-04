@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estoque — Loja de Carros</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="topo-inner">
+      <h1 class="logo">CARS<span>Motors</span></h1>
+      <p class="slogan">estoque atualizado toda semana</p>
+    </div>
+  </header>
+
+  <!-- barra de filtros -->
+  <div class="filtros-wrap">
+    <div class="filtros">
+      <input type="text" id="busca" placeholder="Buscar por modelo..." />
+
+      <select id="filtro-marca">
+        <option value="">Todas as marcas</option>
+        <option value="Chevrolet">Chevrolet</option>
+        <option value="Fiat">Fiat</option>
+        <option value="Volkswagen">Volkswagen</option>
+        <option value="Toyota">Toyota</option>
+        <option value="Hyundai">Hyundai</option>
+        <option value="Honda">Honda</option>
+      </select>
+      <select id="filtro-cor">
+  <option value="">Todas as cores</option>
+  <option value="Branco">Branco</option>
+  <option value="Prata">Prata</option>
+  <option value="Preto">Preto</option>
+  <option value="Cinza">Cinza</option>
+  <option value="Vermelho">Vermelho</option>
+</select>
+
+      <select id="ordenar">
+        <option value="">Ordenar por</option>
+        <option value="preco-asc">Menor preço</option>
+        <option value="preco-desc">Maior preço</option>
+        <option value="ano-desc">Mais novo</option>
+      </select>
+      <button id="limpar-filtros" type="button">Limpar filtros</button> 
+    </div>
+  </div>
+
+  <!-- grade de carros: preenchida pelo script.js a partir de cars.js -->
+  <main id="grade" class="grade"></main>
+
+  <p id="vazio" class="vazio" hidden>Nenhum carro encontrado com esses filtros.</p>
+
+  <footer class="rodape">
+    <p>Cars Motors — Rua Exemplo, 123, Sua Cidade</p>
+    <p><a href="https://wa.me/5500000000000" target="_blank" rel="noopener">Falar no WhatsApp</a></p>
+  </footer>
+
+  <script src="cars.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
